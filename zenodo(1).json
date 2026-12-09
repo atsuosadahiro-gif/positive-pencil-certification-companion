@@ -1,0 +1,29 @@
+{
+  "title": "Computational companion to Sharp bounded-error certification of calibrated proportionality in symmetric positive pencils",
+  "creators": [
+    {
+      "name": "Sadahiro, Atsuo",
+      "orcid": "0009-0007-0245-0426"
+    }
+  ],
+  "description": "<p>Standalone exact-rational computational companion to Q-SPACE-INT-P1, manuscript v1.0.0 (Hexagon 2612.00811v1). The original S19 audit performs 452 selected finite checks on synthetic rational positive matrix pencils, including response reconstruction, derivative ranks, two-slice error gates, and reflection-threshold examples. The replay compares the reference certificate byte-for-byte. Six of eighteen combined gates pass; twelve return HOLD. These computations do not constitute formal proof verification or external human expert peer review. Generative AI was extensively used. Historical priority is not established. The manuscript is separately licensed CC BY 4.0.</p>",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "keywords": [
+    "symmetric positive pencils",
+    "bounded-error certification",
+    "rational reconstruction",
+    "exact rational arithmetic",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://hexagonmath.org/2612.00811v1",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
